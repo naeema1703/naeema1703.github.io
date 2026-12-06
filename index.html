@@ -4,9 +4,70 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ummulkusum Musa | Aspiring Backend Developer</title>
-  <!-- Full HTML template structure including styles, metadata, and featured project cards for KusumFund, CampusFlow, and ASCII Art Web -->
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 2.5rem 1.25rem; }
+    .container { max-width: 860px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1.75rem; margin-bottom: 2rem; }
+    h1 { font-size: 2.1rem; margin-bottom: 0.35rem; }
+    .tagline { color: var(--accent); font-weight: 600; font-size: 1.05rem; margin-bottom: 0.85rem; }
+    .bio { color: var(--muted); max-width: 720px; margin-bottom: 1.1rem; }
+    .links a { display: inline-block; margin-right: 1.25rem; color: var(--accent); text-decoration: none; font-weight: 600; }
+    h2 { font-size: 1.3rem; margin: 2rem 0 1rem; color: #e2e8f0; border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+    .badge { background: var(--card); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-size: 0.9rem; }
+    .grid { display: grid; gap: 1.25rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.35rem; }
+    .card h3 { margin-bottom: 0.35rem; font-size: 1.15rem; }
+    .tech { color: var(--accent); font-size: 0.85rem; margin-bottom: 0.65rem; font-weight: 600; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.9rem; }
+    .card a, footer a { color: var(--accent); text-decoration: none; font-size: 0.92rem; font-weight: 600; }
+    footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 0.88rem; }
+  </style>
 </head>
 <body>
-  <!-- Container with header, technical skills badges, featured projects grid, and footer -->
+  <div class="container">
+    <header>
+      <h1>Ummulkusum Musa</h1>
+      <div class="tagline">Aspiring Backend Developer (Python &amp; Go) | HTML/CSS | AI Enthusiast | Learn2Earn Trainee</div>
+      <p class="bio">Based in Otukpo, Benue State, Nigeria. Focused on modular software systems in Python and Go, foundational web dev, and AI.</p>
+      <div class="links">
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:ummulqulsum1703@gmail.com">Email</a>
+      </div>
+    </header>
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <span class="badge">Python</span><span class="badge">Go (Golang)</span><span class="badge">HTML &amp; CSS</span><span class="badge">Modular Architecture</span><span class="badge">REST API</span><span class="badge">Git &amp; GitHub</span><span class="badge">Linux CLI</span>
+      </div>
+    </section>
+    <section>
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>KusumFund — Automated Micro-Savings CLI</h3>
+          <div class="tech">Python &bull; Security &bull; REST API</div>
+          <p>Modular Python fintech CLI for automated savings, KYC validation, and SHA-256 security.</p>
+          <a href="https://github.com" target="_blank" rel="noopener">View Source &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>CampusFlow — Helpdesk &amp; SLA System</h3>
+          <div class="tech">Python &bull; Collaboration &bull; Unit Testing</div>
+          <p>Collaborative command-line ticketing system featuring SLA tracking and automated unit tests.</p>
+          <a href="https://github.com" target="_blank" rel="noopener">View Source &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>ASCII Art Web &amp; CLI Calculators</h3>
+          <div class="tech">Go (Golang) &bull; HTML/CSS &bull; Python</div>
+          <p>Go HTTP server and CLI tools converting text into custom ASCII banner typography.</p>
+          <a href="https://github.com" target="_blank" rel="noopener">View Source &rarr;</a>
+        </div>
+      </div>
+    </section>
+    <footer>&copy; 2026 Ummulkusum Musa &bull; Built with HTML &amp; CSS &bull; Hosted on GitHub Pages</footer>
+  </div>
 </body>
 </html>
