@@ -1,78 +1,111 @@
-<!DOCTYPE html>
+cd ~/naeema1703.github.io && python3 -c '
+html = """<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ummulkusum Musa | Aspiring Backend Developer</title>
+  <title>Ummulkusum Musa — Aspiring Backend Developer</title>
   <style>
+    :root { --bg: #090d16; --surface: #111827; --border: #1f2937; --accent: #38bdf8; --text: #f3f4f6; --muted: #9ca3af; --green: #34d399; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; line-height: 1.6; padding: 2.5rem 1.25rem; }
-    .container { max-width: 860px; margin: 0 auto; }
-    header { border-bottom: 1px solid #334155; padding-bottom: 1.75rem; margin-bottom: 2rem; }
-    h1 { font-size: 2.1rem; margin-bottom: 0.35rem; }
-    .tagline { color: #38bdf8; font-weight: 600; font-size: 1.05rem; margin-bottom: 0.85rem; }
-    .bio { color: #94a3b8; max-width: 720px; margin-bottom: 1.1rem; }
-    .links a { display: inline-block; margin-right: 1.25rem; color: #38bdf8; text-decoration: none; font-weight: 600; }
-    h2 { font-size: 1.3rem; margin: 2rem 0 1rem; color: #e2e8f0; border-left: 4px solid #38bdf8; padding-left: 0.75rem; }
-    .skills { display: flex; flex-wrap: wrap; gap: 0.55rem; }
-    .badge { background: #1e293b; border: 1px solid #334155; padding: 0.4rem 0.8rem; border-radius: 6px; font-size: 0.9rem; }
-    .grid { display: grid; gap: 1.25rem; }
-    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1.35rem; }
-    .card h3 { margin-bottom: 0.35rem; font-size: 1.15rem; }
-    .tech { color: #38bdf8; font-size: 0.85rem; margin-bottom: 0.65rem; font-weight: 600; }
-    .card p { color: #94a3b8; font-size: 0.95rem; margin-bottom: 0.9rem; }
-    .card a { color: #38bdf8; text-decoration: none; font-size: 0.92rem; font-weight: 600; }
-    footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #334155; text-align: center; color: #94a3b8; font-size: 0.88rem; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: radial-gradient(circle at 50% 0%, #0f1c34 0%, #090d16 55%); color: #f3f4f6; line-height: 1.65; }
+    nav { position: sticky; top: 0; z-index: 20; background: rgba(9, 13, 22, 0.9); border-bottom: 1px solid #1f2937; }
+    .nav-inner { max-width: 960px; margin: 0 auto; padding: 0.95rem 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .brand { font-weight: 700; font-size: 1.05rem; color: #f3f4f6; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; }
+    .brand-dot { width: 8px; height: 8px; border-radius: 50%; background: #38bdf8; }
+    .nav-links { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+    .nav-links a { color: #9ca3af; text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    .nav-links a:hover { color: #f3f4f6; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+    .hero { padding: 4rem 0 3.25rem; border-bottom: 1px solid #1f2937; }
+    .status-pill { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.3); color: #38bdf8; font-size: 0.82rem; font-weight: 600; padding: 0.3rem 0.85rem; border-radius: 999px; margin-bottom: 1.25rem; }
+    .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #34d399; }
+    h1 { font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; line-height: 1.15; margin-bottom: 0.7rem; }
+    .role-line { font-size: 1.12rem; color: #d1d5db; font-weight: 500; margin-bottom: 1rem; }
+    .hero-summary { color: #9ca3af; max-width: 680px; font-size: 1rem; margin-bottom: 1.75rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .btn { display: inline-flex; align-items: center; padding: 0.7rem 1.35rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .btn-primary { background: #38bdf8; color: #090d16; }
+    .btn-secondary { background: #111827; border: 1px solid #1f2937; color: #f3f4f6; }
+    .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 2.5rem; }
+    .pillar { background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 1.15rem 1.25rem; }
+    .pillar-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: #38bdf8; font-weight: 700; margin-bottom: 0.3rem; }
+    .pillar h3 { font-size: 1rem; margin-bottom: 0.3rem; }
+    .pillar p { font-size: 0.88rem; color: #9ca3af; }
+    section { padding: 3.25rem 0; border-bottom: 1px solid #1f2937; }
+    .section-kicker { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #38bdf8; font-weight: 700; margin-bottom: 0.35rem; }
+    h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .section-lead { color: #9ca3af; font-size: 0.96rem; max-width: 700px; margin-bottom: 1.65rem; }
+    .about-grid, .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.15rem; }
+    .about-card, .skill-panel { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 1.35rem; }
+    .about-card h3, .skill-panel h3 { font-size: 1.02rem; color: #38bdf8; margin-bottom: 0.55rem; }
+    .about-card p { font-size: 0.93rem; color: #9ca3af; }
+    .case-list { display: grid; gap: 1.4rem; }
+    .case-card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 1.55rem; }
+    .case-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 0.5rem; }
+    .case-header h3 { font-size: 1.18rem; font-weight: 700; }
+    .badge { font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 999px; background: rgba(56, 189, 248, 0.12); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); }
+    .stack-row { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1rem; }
+    .stack-tag { font-family: monospace; font-size: 0.78rem; background: #090d16; color: #cbd5e1; border: 1px solid #1f2937; padding: 0.2rem 0.55rem; border-radius: 5px; }
+    .case-body { display: grid; gap: 0.55rem; font-size: 0.94rem; color: #d1d5db; margin-bottom: 1.15rem; }
+    .case-link { color: #38bdf8; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .tag { background: #090d16; border: 1px solid #1f2937; color: #e5e7eb; font-size: 0.84rem; padding: 0.3rem 0.65rem; border-radius: 6px; }
+    .collab-panel { background: #111827; border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 14px; padding: 1.85rem; }
+    .collab-panel p { color: #9ca3af; max-width: 680px; margin: 0.5rem 0 1.4rem; font-size: 0.96rem; }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.9rem; margin-bottom: 1.4rem; }
+    .contact-card { background: #090d16; border: 1px solid #1f2937; border-radius: 10px; padding: 0.95rem 1.1rem; text-decoration: none; }
+    .contact-card span { display: block; font-size: 0.78rem; color: #9ca3af; margin-bottom: 0.2rem; }
+    .contact-card strong { color: #f3f4f6; font-size: 0.92rem; word-break: break-all; }
+    footer { text-align: center; padding: 2.25rem 1.5rem; color: #9ca3af; font-size: 0.86rem; }
   </style>
 </head>
 <body>
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="brand"><span class="brand-dot"></span> Ummulkusum Musa</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#collaborate">Collaborate &amp; Contact</a>
+      </div>
+    </div>
+  </nav>
   <div class="container">
-    <header>
-      <h1>Ummulkusum Musa</h1>
-      <div class="tagline">Aspiring Backend Developer (Python &amp; Go) | HTML/CSS | AI Enthusiast | Learn2Earn Trainee</div>
-      <p class="bio">Based in Otukpo, Benue State, Nigeria. Focused on modular software systems in Python and Go, foundational web dev, and AI.</p>
-      <div class="links">
-        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:ummulqulsum1703@gmail.com">Email</a>
+    <header class="hero">
+      <div class="status-pill"><span class="status-dot"></span> Open to Internships, Junior Roles &amp; Collaborations</div>
+      <h1>Hi, welcome to my portfolio.<br>I am Ummulkusum Musa.</h1>
+      <div class="role-line">Aspiring Backend Developer (Python &amp; Go) &bull; HTML/CSS &bull; AI Enthusiast</div>
+      <p class="hero-summary">Based in Otukpo, Benue State, Nigeria, and currently training in the <strong>Learn2Earn Talent Nation</strong> program. I design and build modular, secure, and well-tested backend and CLI systems—and partner with fellow engineers to build impactful software together.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View Engineering Case Studies</a>
+        <a href="#collaborate" class="btn btn-secondary">Let us Collaborate &amp; Build Together</a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Profile</a>
+      </div>
+      <div class="pillars">
+        <div class="pillar"><div class="pillar-label">Architecture</div><h3>Modular Backend Systems</h3><p>Clean separation of concerns across services, persistence, and validation layers in Python and Go.</p></div>
+        <div class="pillar"><div class="pillar-label">Security</div><h3>Defensive Engineering</h3><p>Practical experience with SHA-256 credential hashing, KYC regex validation, and SMS OTP 2FA.</p></div>
+        <div class="pillar"><div class="pillar-label">Teamwork</div><h3>Git &amp; Automated Testing</h3><p>Multi-contributor pull-request workflows backed by Python unittest edge-case verification.</p></div>
       </div>
     </header>
-    <section>
-      <h2>Technical Skills</h2>
-      <div class="skills">
-        <span class="badge">Python</span>
-        <span class="badge">Go (Golang)</span>
-        <span class="badge">HTML &amp; CSS</span>
-        <span class="badge">Modular Architecture</span>
-        <span class="badge">REST API</span>
-        <span class="badge">Git &amp; GitHub</span>
-        <span class="badge">Linux CLI</span>
+    <section id="about">
+      <div class="section-kicker">Background</div>
+      <h2>About &amp; Engineering Focus</h2>
+      <p class="section-lead">Focused on turning real-world operational challenges into clean, maintainable software.</p>
+      <div class="about-grid">
+        <div class="about-card"><h3>What I Build</h3><p>I develop command-line applications, web backends, and data-driven workflows using Python and Go (Golang), paired with responsive HTML and CSS interfaces. Every project emphasizes input validation, predictable state transitions, and reliable storage.</p></div>
+        <div class="about-card"><h3>Training &amp; Direction</h3><p>As a Talent Nation Trainee at <strong>Learn2Earn</strong>, I actively collaborate on team repositories while deepening my interest in Artificial Intelligence, RESTful API design, and scalable backend infrastructure.</p></div>
       </div>
     </section>
-    <section>
-      <h2>Featured Projects</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>KusumFund — Automated Micro-Savings CLI</h3>
-          <div class="tech">Python &bull; Security &bull; REST API</div>
-          <p>Modular Python fintech CLI for automated savings, KYC validation, and SHA-256 security.</p>
-          <a href="https://github.com" target="_blank" rel="noopener">View Source &rarr;</a>
-        </div>
-        <div class="card">
-          <h3>CampusFlow — Helpdesk &amp; SLA System</h3>
-          <div class="tech">Python &bull; Collaboration &bull; Unit Testing</div>
-          <p>Collaborative command-line ticketing system featuring SLA tracking and automated unit tests.</p>
-          <a href="https://github.com" target="_blank" rel="noopener">View Source &rarr;</a>
-        </div>
-        <div class="card">
-          <h3>ASCII Art Web &amp; CLI Calculators</h3>
-          <div class="tech">Go (Golang) &bull; HTML/CSS &bull; Python</div>
-          <p>Go HTTP server and CLI tools converting text into custom ASCII banner typography.</p>
-          <a href="https://github.com" target="_blank" rel="noopener">View Source &rarr;</a>
-        </div>
-      </div>
-    </section>
-    <footer>&copy; 2026 Ummulkusum Musa &bull; Built with HTML &amp; CSS &bull; Hosted on GitHub Pages</footer>
-  </div>
-</body>
-</html>
+    <section id="projects">
+      <div class="section-kicker">Selected Work</div>
+      <h2>Engineering Case Studies</h2>
+      <p class="section-lead">Real-world problems translated into structured, verifiable codebases.</p>
+      <div class="case-list">
+        <article class="case-card">
+          <div class="case-header"><h3>KusumFund — Automated Micro-Savings &amp; Digital Wallet CLI</h3><span class="badge">Solo Developer</span></div>
+          <div class="stack-row"><span class="stack-tag">Python 3</span><span class="stack-tag">SHA-256</span><span class="stack-tag">Termii SMS REST API</span><span class="stack-tag">JSON Ledger</span></div>
+          <div class="case-body">
+            <div><strong>Problem:</strong> Students and everyday earners often struggle to save consistently when incoming funds remain in a single spendable balance.</div>
